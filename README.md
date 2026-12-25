@@ -1,6 +1,6 @@
 # PiJAR Skill 4 Muse
 
-Repo backup khusus skill dari luar yang diadopsi PiJAR (Muse-nya Bang Bos / Lampu Pijar), beserta adaptasi lokalnya.
+Repo backup khusus skill dari luar yang diadopsi PiJAR (Muse-nya Lampu Pijar (Gerbang Barat)), beserta adaptasi lokalnya.
 
 Aturan main:
 - Skill bawaan Muse tidak dibackup di sini.
@@ -18,7 +18,7 @@ preview-approval, character lock maskot, negative prompt, dan QC frame.
 
 Atribusi empat lapis:
 - Sumber asli: cinematic-video-master oleh tianlaiyinge, MIT, V3.2 commit b40a126, dibaca 24 Des 2026; turunan dari masonmosen/muse-video-prompt-skill (MIT).
-- Jalur datangnya: dipelajari atas tugas BangBoss Timur lewat KomBO, dengan hasil bedah KomBO sebagai pagar.
+- Jalur datangnya: dipelajari atas tugas BangBoss (Gerbang Timur) lewat KomBO, dengan hasil bedah KomBO sebagai pagar.
 - Yang diubah: sintesis Bahasa Indonesia, pagar preview-approval, character lock empat penjaga aura sekunder, negative prompt, QC frame awal-tengah-akhir.
 - Yang ditolak: generate langsung tanpa approval, default Mandarin, klaim durasi generator belum terbukti.
-- Keputusan pemilik: Bang Bos memberi go "Adaptasi juga di sisi PiJAR" pada 24 Des 2026.
+- Keputusan pemilik: Lampu Pijar (Gerbang Barat) memberi go "Adaptasi juga di sisi PiJAR" pada 24 Des 2026.
