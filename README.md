@@ -15,3 +15,10 @@ Adaptasi PiJAR (2026-12-24) dari pembelajaran skill
 lewat KomBO. Berisi suplemen penyutradaraan sinematik untuk produksi video
 PiJAR: berpikir sutradara, cahaya fisik, kamera bermotif, ritme,
 preview-approval, character lock maskot, negative prompt, dan QC frame.
+
+Atribusi empat lapis:
+- Sumber asli: cinematic-video-master oleh tianlaiyinge, MIT, V3.2 commit b40a126, dibaca 24 Des 2026; turunan dari masonmosen/muse-video-prompt-skill (MIT).
+- Jalur datangnya: dipelajari atas tugas BangBoss Timur lewat KomBO, dengan hasil bedah KomBO sebagai pagar.
+- Yang diubah: sintesis Bahasa Indonesia, pagar preview-approval, character lock empat penjaga aura sekunder, negative prompt, QC frame awal-tengah-akhir.
+- Yang ditolak: generate langsung tanpa approval, default Mandarin, klaim durasi generator belum terbukti.
+- Keputusan pemilik: Bang Bos memberi go "Adaptasi juga di sisi PiJAR" pada 24 Des 2026.

@@ -2,6 +2,14 @@
 
 Suplemen lokal untuk skill `video_series_production`, diadaptasi pada 2026-12-24 atas persetujuan Bang Bos dari pembelajaran skill cinematic-video-master (tugas belajar lewat KomBO). Ini sintesis Bahasa Indonesia, bukan salinan mentah: yang ditolak adalah generate langsung tanpa preview-approval, default bahasa Mandarin, dan klaim durasi generator yang belum terbukti.
 
+Atribusi empat lapis:
+- Sumber asli: cinematic-video-master oleh tianlaiyinge, MIT, V3.2 commit b40a126, dibaca 24 Des 2026; turunan dari masonmosen/muse-video-prompt-skill (MIT).
+- Jalur datangnya: dipelajari atas tugas BangBoss Timur lewat KomBO, dengan hasil bedah KomBO sebagai pagar.
+- Yang diubah: sintesis Bahasa Indonesia, pagar preview-approval, character lock empat penjaga aura sekunder, negative prompt, QC frame awal-tengah-akhir.
+- Yang ditolak: generate langsung tanpa approval, default Mandarin, klaim durasi generator belum terbukti.
+- Keputusan pemilik: Bang Bos memberi go "Adaptasi juga di sisi PiJAR" pada 24 Des 2026.
+
+
 ## Berpikir sebagai sutradara
 
 - Mulai dari satu kalimat situasi. Turunkan jadi keputusan eksplisit: situasi, motivasi karakter, cahaya fisik, komposisi, gerakan kamera bermotif, dan ritme durasi.
